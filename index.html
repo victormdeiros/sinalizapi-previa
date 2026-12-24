@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SinalizaPI</title>
+<meta name="description" content="Demonstração do SinalizaPI para gestão integrada de riscos fiscais.">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<meta name="theme-color" content="#38222E">
+<link rel="icon" href="assets/icone.png">
+<link rel="manifest" href="manifest.webmanifest">
+<!--
+  AVISO DE CONFIDENCIALIDADE — SinalizaPI
+  Build de demonstração. Todo o conteúdo (texto, layout, dados, identidade visual
+  e código) é propriedade da ScaleX Hub AI Innovation LTDA. Cópia, redistribuição,
+  engenharia reversa ou uso comercial não são autorizados sem contrato escrito.
+  Se você acessou este link sem autorização, encerre a visita.
+-->
+<link rel="stylesheet" href="css/estilo.css">
+<style id="guarda-estilo">
+html.guarda-ativo #entrada,html.guarda-ativo .topo,html.guarda-ativo .casca,html.guarda-ativo #cop,html.guarda-ativo #dlg,html.guarda-ativo #dica,html.guarda-ativo #aviso{visibility:hidden!important}
+html.sem-selecao *{user-select:none!important;-webkit-user-select:none!important}
+#guarda{position:fixed;inset:0;z-index:2147483646;display:flex;align-items:center;justify-content:center;padding:24px;background:#38222E;color:#F7EEF1;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+#guarda.oculto{display:none}
+#guarda .cartao{width:100%;max-width:420px;background:#FBF7F8;color:#38222E;border-radius:16px;padding:28px 26px;box-shadow:0 24px 80px rgba(0,0,0,.35)}
+#guarda h1{margin:0 0 6px;font-size:1.35rem;letter-spacing:-.01em}
+#guarda p{margin:0 0 18px;font-size:.92rem;line-height:1.5;color:#5E4A55}
+#guarda label{display:block;font-size:.8rem;font-weight:600;margin-bottom:6px}
+#guarda input{width:100%;box-sizing:border-box;padding:12px 14px;border:1px solid #D9CBD2;border-radius:10px;font:inherit;background:#fff;color:#38222E}
+#guarda input:focus{outline:2px solid #E64F2D;outline-offset:1px}
+#guarda button{margin-top:14px;width:100%;padding:12px 14px;border:0;border-radius:10px;background:#38222E;color:#fff;font:inherit;font-weight:600;cursor:pointer}
+#guarda button:hover{background:#4A2E3C}
+#guarda button:disabled{opacity:.6;cursor:progress}
+#guarda .erro{margin-top:10px;font-size:.85rem;color:#B42318;min-height:1.2em}
+#guarda .rodape{margin-top:22px;font-size:.72rem;line-height:1.45;color:#7C6571}
+#guarda .rodape b{color:#38222E}
+</style>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<div id="guarda">
+  <form class="cartao" id="g-form" autocomplete="off">
+    <h1>SinalizaPI</h1>
+    <p>Ambiente de demonstração com dados fictícios. Informe a senha recebida para abrir o protótipo.</p>
+    <label for="g-senha">Senha de acesso</label>
+    <input id="g-senha" name="senha" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" required>
+    <button id="g-entrar" type="submit">Abrir demonstração</button>
+    <div class="erro" id="g-erro" role="alert" aria-live="assertive"></div>
+    <div class="rodape"><b>Conteúdo confidencial.</b> Cópia, redistribuição ou engenharia reversa não são autorizadas. © ScaleX Hub AI Innovation LTDA.</div>
+  </form>
+</div>
+<div id="entrada"></div>
+<header class="topo" id="topo"></header>
+<div class="casca">
+  <aside class="lado" id="lado"></aside>
+  <main id="conteudo" tabindex="-1"></main>
+</div>
+<div id="cop"></div>
+<dialog id="dlg"></dialog>
+<div id="dica" aria-hidden="true"></div>
+<div id="aviso" role="status" aria-live="polite"></div>
+<noscript>Ative o JavaScript para usar o protótipo.</noscript>
+<script src="js/entrada.js"></script>
+</body>
+</html>
